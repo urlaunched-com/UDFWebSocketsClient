@@ -15,7 +15,7 @@ let package = Package(
             targets: ["UDFWebSocketsClient"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/Maks-Jago/SwiftUI-UDF", from: "2.0.0-alpha.5"),
+        .package(url: "https://github.com/Maks-Jago/SwiftUI-UDF", from: "2.0.0-alpha.7"),
         .package(url: "https://github.com/nerzh/Action-Cable-Swift", from: "1.0.1")
 //        .package(url: "https://github.com/vapor/websocket-kit", from: "2.0.0")
     ],
